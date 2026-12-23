@@ -1,0 +1,32 @@
+{
+  "name": "gramont-final",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --test tests/*.test.mjs",
+    "format": "prettier --write src server shared tests vite.config.js index.html"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "^7.0.1",
+    "@fontsource-variable/geologica": "^5.3.1",
+    "@fontsource-variable/golos-text": "^5.3.1",
+    "ant-design-vue": "^4.2.6",
+    "axios": "^1.7.0",
+    "pinia": "^3.0.0",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.0",
+    "prettier": "^3.10.3",
+    "vite": "^6.1.0"
+  }
+}
